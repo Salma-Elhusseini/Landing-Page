@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumine Parfum | Signature Scents</title>
+  <meta name="description" content="Discover luxury perfume collections crafted with rare ingredients and timeless elegance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#hero" class="brand">Lumine<span>Parfum</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#notes">Fragrance Notes</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+          <span class="icon-inline" id="themeIcon" aria-hidden="true">&#9790;</span>
+          <span id="themeLabel">Light</span>
+        </button>
+        <button class="icon-btn" id="openCartBtn" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+        <a href="#newsletter" class="btn btn-sm nav-cta">Get Offer</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Luxury Perfume House</p>
+        <h1>Wear a Scent That Tells Your Story.</h1>
+        <p class="hero-text">
+          Explore artisan-crafted perfumes designed for modern elegance. Discover your signature blend from floral, woody, and amber collections.
+        </p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn">Shop Signature Collection</a>
+          <a href="#about" class="btn btn-ghost">Our Craft</a>
+        </div>
+        <div class="hero-stats">
+          <article><strong class="counter" data-target="42" data-suffix="K+">0</strong><span>Happy Customers</span></article>
+          <article><strong class="counter" data-target="98" data-suffix="%">0</strong><span>Repeat Orders</span></article>
+          <article><strong class="counter" data-target="24" data-suffix="h">0</strong><span>Worldwide Dispatch</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="collection">
+      <div class="section-head reveal">
+        <p class="eyebrow">Best Sellers</p>
+        <h2>Our Signature Collection</h2>
+      </div>
+      <div class="filters reveal" id="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="floral">Floral</button>
+        <button class="filter-btn" data-filter="woody">Woody</button>
+        <button class="filter-btn" data-filter="amber">Amber</button>
+      </div>
+      <div class="product-grid">
+        <article class="card reveal" data-category="floral">
+          <span class="tag">Floral</span>
+          <h3>Rose Eclipse</h3>
+          <p>Bulgarian rose, peony heart, and white musk finish.</p>
+          <div class="card-foot">
+            <strong>$79</strong>
+            <div class="card-actions">
+              <button class="quick-view" data-name="Rose Eclipse" data-price="79" data-description="A soft floral profile with peony heart and clean musk finish." data-category="Floral">View</button>
+              <button class="add-cart" data-name="Rose Eclipse" data-price="79">Add</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-category="woody">
+          <span class="tag">Woody</span>
+          <h3>Velvet Cedar</h3>
+          <p>Cedarwood, sandal essence, and smoky vanilla warmth.</p>
+          <div class="card-foot">
+            <strong>$89</strong>
+            <div class="card-actions">
+              <button class="quick-view" data-name="Velvet Cedar" data-price="89" data-description="Warm woody body with smooth sandal and smoky vanilla." data-category="Woody">View</button>
+              <button class="add-cart" data-name="Velvet Cedar" data-price="89">Add</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-category="amber">
+          <span class="tag">Amber</span>
+          <h3>Golden Dusk</h3>
+          <p>Amber resin, saffron spark, and tonka bean sweetness.</p>
+          <div class="card-foot">
+            <strong>$95</strong>
+            <div class="card-actions">
+              <button class="quick-view" data-name="Golden Dusk" data-price="95" data-description="Radiant amber trail layered with saffron and tonka bean." data-category="Amber">View</button>
+              <button class="add-cart" data-name="Golden Dusk" data-price="95">Add</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-category="floral">
+          <span class="tag">Floral</span>
+          <h3>Jasmine Veil</h3>
+          <p>Night jasmine, neroli bloom, and creamy cashmere accord.</p>
+          <div class="card-foot">
+            <strong>$84</strong>
+            <div class="card-actions">
+              <button class="quick-view" data-name="Jasmine Veil" data-price="84" data-description="Luminous jasmine with neroli and a creamy cashmere base." data-category="Floral">View</button>
+              <button class="add-cart" data-name="Jasmine Veil" data-price="84">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt-bg" id="about">
+      <div class="container about reveal">
+        <div>
+          <p class="eyebrow">Why Lumine</p>
+          <h2>Crafted in Small Batches, Designed for Lasting Impressions.</h2>
+          <p>
+            Every bottle is blended by perfumers using responsibly sourced oils and high-grade aroma molecules to ensure depth, longevity, and a balanced dry-down.
+          </p>
+        </div>
+        <ul class="about-list">
+          <li>IFRA-compliant, skin-safe formulations</li>
+          <li>Vegan, cruelty-free ingredients</li>
+          <li>Elegant refillable glass bottles</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section container" id="notes">
+      <div class="section-head reveal">
+        <p class="eyebrow">Fragrance Pyramid</p>
+        <h2>Notes You Will Love</h2>
+      </div>
+      <div class="notes-grid">
+        <article class="note reveal">
+          <h3>Top Notes</h3>
+          <p>Bergamot, pink pepper, mandarin zest for an uplifting opening.</p>
+        </article>
+        <article class="note reveal">
+          <h3>Heart Notes</h3>
+          <p>Rose absolute, jasmine sambac, and lavender for character.</p>
+        </article>
+        <article class="note reveal">
+          <h3>Base Notes</h3>
+          <p>Amber, cedarwood, musk, and vanilla for a long-lasting trail.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="reviews">
+      <div class="section-head reveal">
+        <p class="eyebrow">Customer Love</p>
+        <h2>What People Say</h2>
+      </div>
+      <div class="review-slider reveal">
+        <button class="slider-btn" id="prevReview" aria-label="Previous review">&#10094;</button>
+        <article class="review-card" id="reviewCard">
+          <p class="review-text"></p>
+          <h3 class="review-name"></h3>
+          <span class="review-role"></span>
+        </article>
+        <button class="slider-btn" id="nextReview" aria-label="Next review">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="section alt-bg" id="newsletter">
+      <div class="container newsletter reveal">
+        <div>
+          <p class="eyebrow">10% Welcome Offer</p>
+          <h2>Join the Scent Club</h2>
+          <p>Get early access to new launches and limited editions.</p>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+        <p class="form-message" id="formMessage"></p>
+      </div>
+    </section>
+  </main>
+
+  <div class="cart-toast" id="cartToast" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+
+  <aside class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-btn" id="closeModalBtn" aria-label="Close modal">x</button>
+    <span class="tag" id="modalCategory"></span>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDescription"></p>
+    <p class="modal-price" id="modalPrice"></p>
+    <button class="btn" id="modalAddBtn">Add to Cart</button>
+  </aside>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Close cart">x</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <p>Total: <strong id="cartTotal">$0</strong></p>
+      <button class="btn btn-full" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>&copy; 2026 Lumine Parfum. All rights reserved.</p>
+      <a href="#hero" class="back-top-link">
+        <span class="icon-inline" aria-hidden="true">&#8593;</span>
+        Back to top
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
